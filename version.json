@@ -1,12 +1,31 @@
 {
-  "version": "2026.12.09",
-  "notes": "初始发布：1634 个韩文短语",
+  "version": "2026.12.10.1",
+  "notes": "词库更新",
+  "published_at": "2026-12-10 09:10:45",
   "url": "https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip",
   "mirrors": [
+    "https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip",
+    "https://fastly.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack.zip",
+    "https://gcore.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack.zip",
     "https://cdn.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack.zip",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip"
+    "https://testingcf.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack.zip",
+    "https://ghfast.top/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip",
+    "https://gh.ddlc.top/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip",
+    "https://ghproxy.net/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip"
   ],
-  "sha256": "4e794301c9a3f216b2634ea1deb49dfc56a19fb777e51c26fce3bf642ac67d0c",
-  "size": 69836,
+  "meta_urls": [
+    "https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/version.json",
+    "https://fastly.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/version.json",
+    "https://ghfast.top/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/version.json",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/version.json",
+    "https://cdn.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/version.json",
+    "https://gcore.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/version.json",
+    "https://testingcf.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/version.json",
+    "https://gh.ddlc.top/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/version.json",
+    "https://ghproxy.net/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/version.json"
+  ],
+  "sha256": "0e7e962aaff1f0feba4b9707bb6dc6e8c88ec82679f978750cd54e4b976aff9c",
+  "size": 69856,
   "rows": 7631
 }
