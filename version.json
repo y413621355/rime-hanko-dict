@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.10.008",
+  "version": "2026.12.10.009",
   "notes": "词库更新",
-  "published_at": "2026-12-10 10:44:05",
+  "published_at": "2026-12-10 15:25:54",
   "pack": "hanko_pack.zip",
   "url": "https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip",
   "mirrors": [
@@ -26,10 +26,18 @@
     "https://gh.ddlc.top/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/version.json",
     "https://ghproxy.net/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/version.json"
   ],
-  "sha256": "a4f07454abb0dfe20c1e98c9831d5501f9a204966a71d3fdd873866cbe5055eb",
-  "size": 69861,
+  "sha256": "629e10a5591a5064a766142d41b63ec3cf10f39b2d02f58864f02252357b996e",
+  "size": 69995,
   "rows": 7631,
   "history": [
+    {
+      "version": "2026.12.10.009",
+      "published_at": "2026-12-10 15:25:54",
+      "rows": 7631,
+      "size": 69995,
+      "notes": "词库更新",
+      "sha256": "629e10a5591a5064a766142d41b63ec3cf10f39b2d02f58864f02252357b996e"
+    },
     {
       "version": "2026.12.10.008",
       "published_at": "2026-12-10 10:44:05",
