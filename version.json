@@ -1,19 +1,19 @@
 {
-  "version": "2026.12.10.004",
+  "version": "2026.12.10.006",
   "notes": "词库更新",
-  "published_at": "2026-12-10 10:14:46",
-  "pack": "hanko_pack_2026.12.10.004.zip",
-  "url": "https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack_2026.12.10.004.zip",
+  "published_at": "2026-12-10 10:38:37",
+  "pack": "hanko_pack.zip",
+  "url": "https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip",
   "mirrors": [
-    "https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack_2026.12.10.004.zip",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack_2026.12.10.004.zip",
-    "https://fastly.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack_2026.12.10.004.zip",
-    "https://gcore.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack_2026.12.10.004.zip",
-    "https://cdn.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack_2026.12.10.004.zip",
-    "https://testingcf.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack_2026.12.10.004.zip",
-    "https://ghfast.top/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack_2026.12.10.004.zip",
-    "https://gh.ddlc.top/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack_2026.12.10.004.zip",
-    "https://ghproxy.net/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack_2026.12.10.004.zip"
+    "https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip",
+    "https://fastly.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack.zip",
+    "https://gcore.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack.zip",
+    "https://cdn.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack.zip",
+    "https://testingcf.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack.zip",
+    "https://ghfast.top/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip",
+    "https://gh.ddlc.top/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip",
+    "https://ghproxy.net/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip"
   ],
   "meta_urls": [
     "https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/version.json",
@@ -26,10 +26,26 @@
     "https://gh.ddlc.top/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/version.json",
     "https://ghproxy.net/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/version.json"
   ],
-  "sha256": "907415f05e877b47ab43491f25665312d66f35c1d8d9adc8c8e97bfafd292132",
-  "size": 69861,
+  "sha256": "cc1dc641c9f8e68fd12f2d34bfe3c8a2e14670872fe354c1fa18518bd1be51d5",
+  "size": 69852,
   "rows": 7631,
   "history": [
+    {
+      "version": "2026.12.10.006",
+      "published_at": "2026-12-10 10:38:37",
+      "rows": 7631,
+      "size": 69852,
+      "notes": "词库更新",
+      "sha256": "cc1dc641c9f8e68fd12f2d34bfe3c8a2e14670872fe354c1fa18518bd1be51d5"
+    },
+    {
+      "version": "2026.12.10.005",
+      "published_at": "2026-12-10 10:16:53",
+      "rows": 7631,
+      "size": 69861,
+      "notes": "词库更新",
+      "sha256": "907415f05e877b47ab43491f25665312d66f35c1d8d9adc8c8e97bfafd292132"
+    },
     {
       "version": "2026.12.10.004",
       "published_at": "2026-12-10 10:14:46",
