@@ -1,0 +1,12 @@
+{
+  "version": "2026.12.09",
+  "notes": "初始发布：1634 个韩文短语",
+  "url": "https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip",
+  "mirrors": [
+    "https://cdn.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack.zip",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip"
+  ],
+  "sha256": "4e794301c9a3f216b2634ea1deb49dfc56a19fb777e51c26fce3bf642ac67d0c",
+  "size": 69836,
+  "rows": 7631
+}
