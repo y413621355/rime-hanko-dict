@@ -1,18 +1,19 @@
 {
-  "version": "2026.12.10.1",
+  "version": "2026.12.10.004",
   "notes": "词库更新",
-  "published_at": "2026-12-10 09:10:45",
-  "url": "https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip",
+  "published_at": "2026-12-10 10:14:46",
+  "pack": "hanko_pack_2026.12.10.004.zip",
+  "url": "https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack_2026.12.10.004.zip",
   "mirrors": [
-    "https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip",
-    "https://fastly.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack.zip",
-    "https://gcore.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack.zip",
-    "https://cdn.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack.zip",
-    "https://testingcf.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack.zip",
-    "https://ghfast.top/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip",
-    "https://gh.ddlc.top/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip",
-    "https://ghproxy.net/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack.zip"
+    "https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack_2026.12.10.004.zip",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack_2026.12.10.004.zip",
+    "https://fastly.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack_2026.12.10.004.zip",
+    "https://gcore.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack_2026.12.10.004.zip",
+    "https://cdn.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack_2026.12.10.004.zip",
+    "https://testingcf.jsdelivr.net/gh/y413621355/rime-hanko-dict@main/hanko_pack_2026.12.10.004.zip",
+    "https://ghfast.top/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack_2026.12.10.004.zip",
+    "https://gh.ddlc.top/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack_2026.12.10.004.zip",
+    "https://ghproxy.net/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/hanko_pack_2026.12.10.004.zip"
   ],
   "meta_urls": [
     "https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/version.json",
@@ -25,7 +26,49 @@
     "https://gh.ddlc.top/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/version.json",
     "https://ghproxy.net/https://raw.githubusercontent.com/y413621355/rime-hanko-dict/main/version.json"
   ],
-  "sha256": "0e7e962aaff1f0feba4b9707bb6dc6e8c88ec82679f978750cd54e4b976aff9c",
-  "size": 69856,
-  "rows": 7631
+  "sha256": "907415f05e877b47ab43491f25665312d66f35c1d8d9adc8c8e97bfafd292132",
+  "size": 69861,
+  "rows": 7631,
+  "history": [
+    {
+      "version": "2026.12.10.004",
+      "published_at": "2026-12-10 10:14:46",
+      "rows": 7631,
+      "size": 69861,
+      "notes": "词库更新",
+      "sha256": "907415f05e877b47ab43491f25665312d66f35c1d8d9adc8c8e97bfafd292132"
+    },
+    {
+      "version": "2026.12.10.003",
+      "published_at": "2026-12-10 10:14:34",
+      "rows": 7631,
+      "size": 69861,
+      "notes": "词库更新",
+      "sha256": "907415f05e877b47ab43491f25665312d66f35c1d8d9adc8c8e97bfafd292132"
+    },
+    {
+      "version": "2026.12.10.002",
+      "published_at": "2026-12-10 10:14:20",
+      "rows": 7631,
+      "size": 69861,
+      "notes": "词库更新",
+      "sha256": "907415f05e877b47ab43491f25665312d66f35c1d8d9adc8c8e97bfafd292132"
+    },
+    {
+      "version": "2026.12.10.001",
+      "published_at": "2026-12-10 10:14:14",
+      "rows": 7631,
+      "size": 69861,
+      "notes": "词库更新",
+      "sha256": "907415f05e877b47ab43491f25665312d66f35c1d8d9adc8c8e97bfafd292132"
+    },
+    {
+      "version": "2026.12.10",
+      "published_at": "2026-12-10 10:07:34",
+      "rows": 7631,
+      "size": 69861,
+      "notes": "词库更新",
+      "sha256": "907415f05e877b47ab43491f25665312d66f35c1d8d9adc8c8e97bfafd292132"
+    }
+  ]
 }
